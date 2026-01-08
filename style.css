@@ -1,5 +1,9 @@
-main {
+body {
+	background-color: #dfe3fa;
+	padding-right: 25%;
+	padding-left: 25%;
 }
+
 h1 {
 	font-family: League Spartan;
 	font-weight: 700;
@@ -7,4 +11,52 @@ h1 {
 	font-size: 36px;
 	line-height: 100%;
 	letter-spacing: -1.13px;
+}
+p {
+	font-family: League Spartan;
+	font-weight: 500;
+	font-size: 13px;
+	line-height: 15px;
+	letter-spacing: -0.1px;
+	color: #888eb0;
+}
+table {
+	width: 100%;
+	flex-direction: column;
+}
+a {
+	color: #7e88c3;
+}
+
+tr {
+	display: flex;
+	width: 100%;
+	background-color: white;
+	padding: 24px 16px;
+	border: solid 25px #48549f1a 10.04%;
+	border-radius: 5px;
+	margin-bottom: 5%;
+	gap: 15px;
+}
+td {
+	font-family: League Spartan;
+	font-weight: 500;
+	font-size: 13px;
+	line-height: 15px;
+	letter-spacing: -0.1px;
+	font-family: League Spartan;
+	font-weight: 500;
+	font-size: 13px;
+	line-height: 15px;
+	letter-spacing: -0.1px;
+	color: #7e88c3;
+}
+.black {
+	font-family: League Spartan;
+	font-weight: 700;
+	font-size: 15px;
+	line-height: 24px;
+	letter-spacing: -0.25px;
+	text-align: right;
+	color: #0c0e16;
 }
